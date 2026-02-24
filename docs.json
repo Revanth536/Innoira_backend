@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password from Settings > Security > Reset Password. An email with a reset link will be sent to the registered email address. The link expires in 24 hours."
+  },
+  {
+    "title": "Refund Policy",
+    "content": "Refunds are allowed within 7 days of purchase. To request a refund, go to Orders > Select Order > Request Refund. Refunds are processed within 5-7 business days."
+  },
+  {
+    "title": "Account Creation",
+    "content": "To create an account, click 'Sign Up' on the homepage. You need a valid email address and a password of at least 8 characters. After signing up, verify your email to activate the account."
+  },
+  {
+    "title": "Subscription Plans",
+    "content": "We offer three plans: Free (up to 5 projects), Pro ($9.99/month, unlimited projects), and Enterprise (custom pricing). You can upgrade or downgrade anytime from Settings > Billing."
+  },
+  {
+    "title": "Data Export",
+    "content": "You can export your data from Settings > Data > Export. We support CSV and JSON formats. Exports are emailed to you within 24 hours of the request."
+  },
+  {
+    "title": "Two-Factor Authentication",
+    "content": "Enable 2FA from Settings > Security > Two-Factor Authentication. We support authenticator apps (Google Authenticator, Authy) and SMS. Once enabled, you'll need the 2FA code on every login."
+  },
+  {
+    "title": "Contacting Support",
+    "content": "You can contact our support team via email at support@example.com or through the in-app chat (bottom right corner). Support hours are Monday–Friday, 9am–6pm EST. Response time is typically within 24 hours."
+  },
+  {
+    "title": "Billing and Invoices",
+    "content": "Invoices are generated automatically on each billing cycle and sent to your registered email. You can also download past invoices from Settings > Billing > Invoice History."
+  },
+  {
+    "title": "Forgot Username",
+    "content": "If you forgot your username, use your registered email to log in. Your username is also visible in Settings > Profile after logging in."
+  },
+  {
+    "title": "Deleting Account",
+    "content": "To delete your account, go to Settings > Account > Delete Account. This action is irreversible and all data will be permanently removed after 30 days."
+  }
+]
